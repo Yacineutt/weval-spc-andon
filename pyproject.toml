@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weval-spc-andon"
+version = "0.1.0"
+description = "SPC control charts and self-evaluated damped-trend forecasts for operations dashboards"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "WEVAL Consulting"}]
+requires-python = ">=3.8"
+keywords = ["spc", "control-chart", "andon", "forecasting", "holt", "observability", "lean", "six-sigma"]
